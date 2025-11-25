@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio QM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orbits" aria-hidden="true">
+    <span class="orbit orbit-one"></span>
+    <span class="orbit orbit-two"></span>
+    <span class="orbit orbit-three"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="logo-mark">
+      <div class="ring"></div>
+      <img src="logo.png" alt="">
+    </div>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#projects">Projets</a>
+      <a href="#skills">Compétences</a>
+      <a class="pill" href="#contact">Me contacter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__text">
+        <p class="eyebrow">Développeur</p>
+        <h1>Je conçois des expériences numériques fluides et audacieuses.</h1>
+        <p class="lede">Identité visuelle, interfaces soignées et développement front-end. Je façonne des produits qui marient précision et mouvement.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Voir mes projets</a>
+          <a class="btn ghost" href="#contact">Parlons-en</a>
+          <a class="btn ghost" href="CV_QM.pdf" download>Télécharger mon CV</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <div class="avatar"><img src="logo.png" alt=""></div>
+        <div class="badge">Disponible dès maintenant</div>
+        <p class="hero__note">Basé à Paris · Télétravail & missions sur place.</p>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <div class="panel__header">
+        <p class="eyebrow">À propos</p>
+        <h2>Une approche rigoureuse centrée sur le mouvement.</h2>
+      </div>
+      <p class="panel__text">Je m'inspire des formes circulaires et des contrastes pour créer des identités fortes. Mon travail combine typographie expressive, transitions maîtrisées et composants réutilisables pour livrer des interfaces performantes.</p>
+    </section>
+
+    <section id="projects" class="grid">
+      <div class="section-title">
+        <p class="eyebrow">Projets</p>
+        <h2>Quelques réalisations</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card__tag">UI/UX</div>
+          <h3>Dashboard analytique</h3>
+          <p>Refonte d'un tableau de bord financier avec visualisations dynamiques et mode sombre.</p>
+          <a class="link" href="#">Voir le cas d'étude</a>
+        </article>
+        <article class="card">
+          <div class="card__tag">Branding</div>
+          <h3>Identité produit</h3>
+          <p>Création d'une identité circulaire déclinée sur web, mobile et print.</p>
+          <a class="link" href="#">Découvrir</a>
+        </article>
+        <article class="card">
+          <div class="card__tag">Front-end</div>
+          <h3>Site vitrine</h3>
+          <p>Développement d'un site performant avec animations légères et responsive.</p>
+          <a class="link" href="#">Visiter</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="panel">
+      <div class="panel__header">
+        <p class="eyebrow">Compétences</p>
+        <h2>Design système & delivery</h2>
+      </div>
+      <div class="skill-tags">
+        <span>Design systems</span>
+        <span>Prototypage</span>
+        <span>UI animée</span>
+        <span>HTML/CSS/JS</span>
+        <span>React</span>
+        <span>Accessibilité</span>
+        <span>Perf front</span>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Un projet en tête ?</h2>
+        <p>Écrivez-moi pour parler de vos objectifs, des délais et du budget.</p>
+      </div>
+      <div class="cta__actions">
+        <a class="btn primary" href="mailto:bonjour@exemple.com">bonjour@exemple.com</a>
+        <a class="btn ghost" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2024 QM — Portefeuille créatif.</p>
+  </footer>
+</body>
+</html>
